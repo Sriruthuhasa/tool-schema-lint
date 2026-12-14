@@ -1,0 +1,13 @@
+[
+  {"name": "search_docs",
+   "description": "Search the product docs and return the top matching passages.",
+   "input_schema": {"type": "object",
+     "properties": {"query": {"type": "string", "description": "What to search for"},
+                    "k": {"type": "integer", "description": "How many passages (1-10)"}},
+     "required": ["query"]}},
+  {"name": "get weather",
+   "description": "Weather",
+   "input_schema": {"type": "object",
+     "properties": {"city": {"type": "str"}, "days": {"type": "array"}},
+     "required": ["city", "country"]}}
+]
